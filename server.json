@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RICK-ORPHEN/keyless-ai",
+  "title": "Keyless AI",
+  "description": "One Keyless key for AI agents: provider keys stay in the vault; calls are checked and logged.",
+  "websiteUrl": "https://www.keyless-ai.com/?utm_source=mcp-registry&utm_campaign=mcp-directory",
+  "repository": { "url": "https://github.com/RICK-ORPHEN/keyless-ai-mcp", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://app.keyless-ai.com/api/mcp" }
+  ]
+}
