@@ -1,0 +1,26 @@
+{
+  "name": "keyless-ai",
+  "version": "1.0.0",
+  "description": "One Keyless key for AI agents: call OpenAI, Gemini, GitHub, Supabase, Stripe, Slack and more from Claude Code while provider keys stay in the Keyless vault. Every call is checked and logged.",
+  "author": {
+    "name": "SQUAREONE Inc.",
+    "url": "https://www.keyless-ai.com/?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-directory"
+  },
+  "homepage": "https://www.keyless-ai.com/?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-directory",
+  "repository": "https://github.com/RICK-ORPHEN/keyless-ai-mcp",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "mcp",
+    "api-keys",
+    "secrets",
+    "vault",
+    "openai",
+    "gemini",
+    "stripe",
+    "github",
+    "keyless"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.keyless-ai.com/legal/privacy",
+  "documentationUrl": "https://docs.keyless-ai.com/install?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-directory"
+}
