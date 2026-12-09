@@ -17,6 +17,23 @@ Keyless AI lets Claude, Codex, Cursor and other MCP clients call AI models and A
 | `keyless_diagnose` | Checks an alias and route before spending credits. |
 | `keyless_status` | Shows which aliases this key can call and the plugin/contract status. |
 
+## Claude Code plugin
+
+Install from this repository's plugin marketplace:
+
+```
+/plugin marketplace add RICK-ORPHEN/keyless-ai-mcp
+/plugin install keyless-ai@keyless-ai
+```
+
+Or in one step (Claude Code 2.1.275 or later):
+
+```
+/plugin install keyless-ai --marketplace RICK-ORPHEN/keyless-ai-mcp
+```
+
+The plugin adds the Keyless remote MCP server and a `keyless-ai` skill that explains how to use the tools. After installing, run `/mcp`, choose `plugin:keyless-ai:keyless-ai` → Authenticate, and sign in to Keyless in the browser. New to Keyless? Create an account: https://app.keyless-ai.com/signup?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-readme
+
 ## Connect
 
 The supported path is the official install guide above: add the Keyless plugin, paste your issued Keyless API key into the install page once, and run the generated command (macOS) or the Install ZIP (Windows). Your API key is not written into MCP config files.
@@ -32,4 +49,4 @@ Claude・Codex・Cursor などの AI ツールから、Keyless のキー1本で�
 - サイト：https://www.keyless-ai.com/?utm_source=github&utm_campaign=mcp-directory
 - 公式の導入手順（Mac・Windows）：https://docs.keyless-ai.com/install
 
-This repository only holds the public MCP Registry listing. © SQUAREONE Inc.
+This repository holds the public MCP Registry listing and the Claude Code plugin. © SQUAREONE Inc.

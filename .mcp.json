@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keyless-ai": {
+      "type": "http",
+      "url": "https://app.keyless-ai.com/api/mcp"
+    }
+  }
+}
