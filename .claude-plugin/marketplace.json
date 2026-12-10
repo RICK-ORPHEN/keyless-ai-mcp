@@ -1,25 +1,32 @@
 {
   "name": "keyless-ai",
   "owner": {
-    "name": "SQUAREONE Inc.",
+    "name": "Keyless AI",
     "url": "https://www.keyless-ai.com/?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-directory"
   },
   "metadata": {
     "description": "Keyless AI plugin for Claude Code: one Keyless key, provider keys stay in the vault.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "keyless-ai",
-      "source": "./",
+      "source": "./plugins/keyless-ai",
       "description": "Call AI models and APIs through one Keyless key. Provider keys stay in the vault; every call is checked against policy, budget and approval, and logged.",
-      "version": "1.0.0",
-      "author": { "name": "SQUAREONE Inc." },
+      "version": "1.0.1",
+      "author": {
+        "name": "Keyless AI"
+      },
       "homepage": "https://www.keyless-ai.com/?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-directory",
       "repository": "https://github.com/RICK-ORPHEN/keyless-ai-mcp",
       "license": "LicenseRef-Proprietary",
       "category": "development",
-      "keywords": ["mcp", "api-keys", "secrets", "vault"]
+      "keywords": [
+        "mcp",
+        "api-keys",
+        "secrets",
+        "vault"
+      ]
     }
   ]
 }
