@@ -32,7 +32,7 @@ Or in one step (Claude Code 2.1.275 or later):
 /plugin install keyless-ai --marketplace RICK-ORPHEN/keyless-ai-mcp
 ```
 
-The plugin adds the Keyless remote MCP server and a `keyless-ai` skill that explains how to use the tools. After installing, run `/mcp`, choose `plugin:keyless-ai:keyless-ai` → Authenticate, and sign in to Keyless in the browser. New to Keyless? Create an account: https://app.keyless-ai.com/signup?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-readme
+The plugin files live in `plugins/keyless-ai/` (tests and CI stay outside the shipped folder). The plugin adds the Keyless remote MCP server and a `keyless-ai` skill that explains how to use the tools. After installing, run `/mcp`, choose `plugin:keyless-ai:keyless-ai` → Authenticate, and sign in to Keyless in the browser. New to Keyless? Create an account: https://app.keyless-ai.com/signup?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=plugin-readme
 
 ## Connect
 
