@@ -114,7 +114,7 @@ class PluginShape(unittest.TestCase):
             self.assertEqual(name, "Keyless AI")
 
     def test_directory_listing_fields(self):
-        # Anthropic's directory form reads displayName and author.url.
+        # Anthropic's directory form reads displayName, author.url and homepage.
         plugin = load(f"{PLUGIN_DIR}/.claude-plugin/plugin.json")
         self.assertEqual(plugin["displayName"], "Keyless AI")
         self.assertEqual(
@@ -122,9 +122,8 @@ class PluginShape(unittest.TestCase):
             "https://www.keyless-ai.com/?utm_source=claude-plugin"
             "&utm_medium=directory&utm_campaign=anthropic-directory",
         )
-        self.assertEqual(
-            urlparse(plugin["author"]["url"]).netloc, urlparse(plugin["homepage"]).netloc
-        )
+        # The form's Links -> Homepage is prefilled from plugin.json homepage.
+        self.assertEqual(plugin["homepage"], plugin["author"]["url"])
 
     def test_signup_entry_is_linked(self):
         text = (ROOT / SKILL).read_text(encoding="utf-8")
